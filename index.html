@@ -1,0 +1,444 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WALID Birthday Chaos 🎉</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Montserrat:wght@400;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg,#07152f,#102d59,#07152f);
+    color: white;
+    font-family: 'Fredoka', sans-serif;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.card {
+    max-width: 650px;
+    width: 100%;
+    padding: 40px 25px;
+    text-align: center;
+    border: 1px solid #6c91d9;
+    border-radius: 25px;
+    background: rgba(255,255,255,.06);
+    box-shadow: 0 0 50px rgba(66,120,220,.2);
+}
+
+.badge {
+    color: #9dbbff;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: clamp(32px,7vw,55px);
+    color: #dce8ff;
+    text-shadow: 0 0 25px #5789ed;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+p {
+    font-size: 16px;
+    line-height: 2;
+    color: #d7e3ff;
+}
+
+.highlight {
+    color: #a9c6ff;
+    font-weight: 700;
+}
+
+button {
+    margin-top: 25px;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 50px;
+    background: #a8c4ff;
+    color: #08172f;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 30px #7ba8ff;
+}
+
+#surprise {
+    display: none;
+    animation: appear 1s ease;
+}
+
+.emoji {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.section {
+    margin-top: 35px;
+    padding: 25px 18px;
+    border: 1px solid #5277b7;
+    border-radius: 18px;
+    background: rgba(255,255,255,.05);
+}
+
+textarea {
+    width: 100%;
+    min-height: 110px;
+    margin-top: 18px;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #789bd9;
+    background: #eaf1ff;
+    color: #102d59;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 15px;
+    resize: vertical;
+    outline: none;
+}
+
+textarea::placeholder {
+    color: #7184a7;
+}
+
+.result {
+    margin-top: 15px;
+    color: #a9c6ff;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    margin-top: 35px;
+    color: #829fda;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.confetti {
+    position: fixed;
+    top: -20px;
+    font-size: 22px;
+    pointer-events: none;
+    animation: fall 4s linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width:400px) {
+    .card {
+        padding: 30px 17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<div class="card">
+
+<!-- OPENING -->
+
+<div id="opening">
+
+<div class="badge">
+🚨 OFFICIAL ANNOUNCEMENT 🚨
+</div>
+
+<h1>WALID'S<br>BIRTHDAY!</h1>
+
+<h2>ATTENTION EVERYONE! 📢</h2>
+
+<p>
+Today is not an ordinary day.<br><br>
+
+Unfortunately, <span class="highlight">WALID</span>
+has survived another year of his life. 💀<br><br>
+
+We would like to congratulate him on getting older,
+but not necessarily on becoming wiser. 😂<br><br>
+
+Please prepare your birthday wishes, your jokes,
+and your patience.<br><br>
+
+Because today...
+</p>
+
+<h2 class="highlight">
+THE MAIN CHARACTER IS WALID! 👑
+</h2>
+
+<p>
+One year older, another year of questionable decisions.
+Let's see what happens next. 😭
+</p>
+
+<button onclick="startParty()">
+OPEN YOUR SURPRISE 🎁
+</button>
+
+</div>
+
+
+<!-- SURPRISE -->
+
+<div id="surprise">
+
+<div class="emoji">🎂🎉🥳</div>
+
+<h1>HAPPY BIRTHDAY WALID!</h1>
+
+<h2>CONGRATULATIONS! 😂</h2>
+
+<p>
+You've officially survived another year of life!
+Honestly, that's an achievement considering
+your questionable decisions. 💀<br><br>
+
+Your age has increased.<br>
+Your responsibilities have increased.<br>
+But your brain... we're still waiting for an update. 😭<br><br>
+
+I hope this year brings you happiness, success,
+money, good health, and most importantly...
+a little more common sense. (You really need it.) 😂<br><br>
+
+May all your dreams come true in 2027,
+may your problems disappear, and may your
+bank account finally stop looking like a sad joke. 💸<br><br>
+
+Remember, you're not getting older,
+you're just becoming a limited edition...
+although the warranty has probably expired by now. 💀<br><br>
+
+Anyway, enjoy your special day!
+You deserve all the happiness, laughter
+and cake in the world! 💙<br><br>
+
+Stay weird, stay awesome,
+and please try not to embarrass yourself
+too much this year.
+</p>
+
+<h2>NOW GO EAT YOUR CAKE! 🎂</h2>
+
+
+<!-- DREAM 2027 -->
+
+<div class="section">
+
+<h2>✨ YOUR 2027 DREAM ✨</h2>
+
+<p>
+Enough jokes for a second... 😂<br>
+What's one dream you really want to achieve in 2027?
+</p>
+
+<textarea
+id="dream"
+placeholder="Write your dream here... 💭">
+</textarea>
+
+<button onclick="saveDream()">
+SAVE MY DREAM ♡
+</button>
+
+<div id="dreamResult" class="result"></div>
+
+</div>
+
+
+<!-- FINAL QUESTION -->
+
+<div class="section">
+
+<h2>👀 ONE LAST THING...</h2>
+
+<p>
+Before you leave, answer this question:<br><br>
+
+If you could change ONE thing about your life,
+what would it be?<br><br>
+
+And don't say becoming a millionaire.
+We know you want that. 💀
+</p>
+
+<textarea
+id="answer"
+placeholder="Your answer...">
+</textarea>
+
+<button onclick="saveAnswer()">
+SUBMIT MY ANSWER ✨
+</button>
+
+<div id="answerResult" class="result"></div>
+
+</div>
+
+
+<footer>
+MADE WITH CHAOS & FRIENDSHIP ✦
+</footer>
+
+</div>
+</div>
+</div>
+
+
+<script>
+
+// Birthday surprise
+
+function startParty() {
+
+    document.getElementById("opening").style.display = "none";
+    document.getElementById("surprise").style.display = "block";
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+    const emojis = ["🎉","🎊","✨","🎂","💙","🥳","⭐"];
+
+    for(let i = 0; i < 80; i++) {
+
+        const item = document.createElement("div");
+
+        item.className = "confetti";
+
+        item.textContent =
+        emojis[Math.floor(Math.random()*emojis.length)];
+
+        item.style.left = Math.random()*100 + "vw";
+
+        item.style.animationDuration =
+        (2 + Math.random()*4) + "s";
+
+        document.body.appendChild(item);
+
+        setTimeout(() => item.remove(), 7000);
+    }
+}
+
+
+// Safe text display
+
+function escapeHTML(text) {
+    const element = document.createElement("div");
+    element.textContent = text;
+    return element.innerHTML;
+}
+
+
+// Save dream
+
+function saveDream() {
+
+    const dream = document.getElementById("dream").value.trim();
+
+    if(!dream) {
+        alert("You forgot to write your dream! 😂");
+        return;
+    }
+
+    localStorage.setItem("walidDream2027", dream);
+
+    document.getElementById("dreamResult").innerHTML =
+    "✨ Your 2027 dream has been saved!<br>" +
+    escapeHTML(dream);
+}
+
+
+// Save answer
+
+function saveAnswer() {
+
+    const answer = document.getElementById("answer").value.trim();
+
+    if(!answer) {
+        alert("Come on WALID, answer the question! 😂");
+        return;
+    }
+
+    localStorage.setItem("walidAnswer", answer);
+
+    document.getElementById("answerResult").innerHTML =
+    "💙 Answer saved successfully!<br>" +
+    "Your secrets are safe... probably. 😂";
+}
+
+
+// Restore saved information
+
+window.addEventListener("DOMContentLoaded", function() {
+
+    const dream = localStorage.getItem("walidDream2027");
+    const answer = localStorage.getItem("walidAnswer");
+
+    if(dream) {
+        document.getElementById("dream").value = dream;
+        document.getElementById("dreamResult").innerHTML =
+        "✨ Your saved dream:<br>" + escapeHTML(dream);
+    }
+
+    if(answer) {
+        document.getElementById("answer").value = answer;
+        document.getElementById("answerResult").innerHTML =
+        "💙 Your answer has been saved!";
+    }
+
+});
+
+</script>
+
+</body>
+</html>
+```
